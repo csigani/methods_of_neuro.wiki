@@ -4,4 +4,4 @@ i found this for GRASP - (GFP Reconstitution Across Synaptic Partners) -- [GRASP
 
 A Student’s Guide to Neural Circuit Tracing -- [https://www.frontiersin.org/articles/10.3389/fnins.2019.00897/full](https://www.frontiersin.org/articles/10.3389/fnins.2019.00897/full)
 
-and the viral tracing mor specific: [https://www.frontiersin.org/articles/10.3389/fnana.2015.00080/full](https://www.frontiersin.org/articles/10.3389/fnana.2015.00080/full)
+and the viral tracing more specific: [https://www.frontiersin.org/articles/10.3389/fnana.2015.00080/full](https://www.frontiersin.org/articles/10.3389/fnana.2015.00080/full)
